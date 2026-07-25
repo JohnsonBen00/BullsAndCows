@@ -59,5 +59,3 @@ Continuous guessing
 Bulls & cows grading
 
 Victory message when solved
-
-I also learned how to expand a simple game into a more flexible and configurable system while keeping the logic clear and maintainable.
